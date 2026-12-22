@@ -1,6 +1,17 @@
+<div align="center">
+
 # DevSecOps Quickstart
 
-A minimal Flask project demonstrating how a repository adopts the reusable security workflow from [DevSecOps](https://github.com/venkatvellapalem/DevSecOps).
+The smallest example of a repository that uses the DevSecOps security gates.
+
+[![Last commit](https://img.shields.io/github/last-commit/venkatvellapalem/devsecops-quickstart?style=flat-square&color=2463EB)](https://github.com/venkatvellapalem/devsecops-quickstart/commits/master)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-3A7C89?style=flat-square&logo=flask&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D7FC4?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+<a href="https://github.com/venkatvellapalem/DevSecOps"><img src="https://img.shields.io/badge/Main%20project-2463EB?style=for-the-badge" alt="Main project" height="28"></a>
+<a href="https://github.com/venkatvellapalem/DevSecOps/blob/main/docs/USE-IT-ON-YOUR-REPO.md"><img src="https://img.shields.io/badge/Adoption%20guide-14243D?style=for-the-badge" alt="Adoption guide" height="28"></a>
+
+</div>
 
 ## What this demonstrates
 
